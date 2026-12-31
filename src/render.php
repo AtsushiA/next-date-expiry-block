@@ -18,7 +18,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 $custom_field_name = isset( $attributes['customFieldName'] ) ? sanitize_text_field( $attributes['customFieldName'] ) : '';
 $date_format       = isset( $attributes['dateFormat'] ) ? sanitize_text_field( $attributes['dateFormat'] ) : 'Y-m-d';
 $text_content      = isset( $attributes['content'] ) ? wp_kses_post( $attributes['content'] ) : '';
-$text_align        = isset( $attributes['textAlign'] ) ? $attributes['textAlign'] : '';
+// textAlign は style 属性へ埋め込むため、許可した値以外は破棄する（CSS インジェクション対策）.
+$text_align = isset( $attributes['textAlign'] ) && is_string( $attributes['textAlign'] )
+	&& in_array( $attributes['textAlign'], array( 'left', 'center', 'right', 'justify' ), true )
+	? $attributes['textAlign']
+	: '';
 
 // If no custom field name is set, render nothing.
 if ( empty( $custom_field_name ) ) {
