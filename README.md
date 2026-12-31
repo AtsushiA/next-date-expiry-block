@@ -42,6 +42,9 @@ npm run release    # Production build + create plugin zip
 
 ## Changelog
 
+### 1.0.1
+- Security: validate `textAlign` attribute against an allowlist to prevent CSS injection into the `style` attribute
+
 ### 1.0.0
 - Security: sanitize `content` attribute on input with `wp_kses_post()`
 - Security: removed empty `view.js` and unused `viewScript` registration
@@ -101,6 +104,9 @@ npm run release    # 本番ビルド + プラグインzip生成
 ```
 
 ## 変更履歴
+
+### 1.0.1
+- セキュリティ: `textAlign` 属性を許可リストで検証し、`style` 属性への CSS インジェクションを防止
 
 ### 1.0.0
 - セキュリティ: `content` 属性の入力時に `wp_kses_post()` でサニタイズ
