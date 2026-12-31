@@ -42,6 +42,9 @@ npm run release    # Production build + create plugin zip
 
 ## Changelog
 
+### 1.0.2
+- CI: Test against the latest WordPress version fetched from the WordPress.org API.
+
 ### 1.0.1
 - Security: validate `textAlign` attribute against an allowlist to prevent CSS injection into the `style` attribute
 
@@ -104,6 +107,9 @@ npm run release    # 本番ビルド + プラグインzip生成
 ```
 
 ## 変更履歴
+
+### 1.0.2
+- CI: WordPress 最新版を API で取得してテストするよう変更
 
 ### 1.0.1
 - セキュリティ: `textAlign` 属性を許可リストで検証し、`style` 属性への CSS インジェクションを防止

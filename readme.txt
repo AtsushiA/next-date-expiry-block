@@ -4,7 +4,7 @@
 Contributors:      WordPress Telex
 Tags:              block, custom-field, date, expiry, conditional
 Tested up to:      6.8
-Stable tag:        1.0.1
+Stable tag:        1.0.2
 License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 A block that displays custom text when a specified custom field date has passed.
@@ -41,6 +41,9 @@ If the custom field is not found on the current post, the block will not render 
 Yes, as long as the custom field stores a date string, you can specify that field name in the block settings.
 
 == Changelog ==
+
+= 1.0.2 =
+* CI: Test against the latest WordPress version fetched from the WordPress.org API.
 
 = 1.0.1 =
 * Security: validate textAlign attribute against an allowlist to prevent CSS injection into the style attribute
